@@ -1,0 +1,337 @@
+/* Custom Styles for Task Manager App */
+
+/* Glassmorphism Utilities */
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.glass-dark {
+    background: rgba(17, 24, 39, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Dark Mode Styles */
+/* Dark Mode Styles */
+.dark {
+    background-color: #020617 !important; /* Slate 950 - Darker Body */
+    color: #e2e8f0;
+}
+
+.dark body {
+    background-color: #020617 !important; /* Slate 950 */
+    color: #e2e8f0;
+}
+
+/* Backgrounds */
+.dark .bg-white,
+.dark .bg-\[\#F7F9FC\] {
+    background-color: #1e293b !important; /* Slate 800 - Lighter Cards */
+    color: #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3) !important; /* Stronger Shadow */
+}
+
+.dark .bg-gray-50,
+.dark .bg-gray-100,
+.dark .bg-gray-200 {
+    background-color: #334155 !important; /* Slate 700 */
+    color: #e2e8f0;
+}
+
+.dark .hover\:bg-gray-50:hover {
+    background-color: #334155 !important;
+}
+
+.dark .hover\:bg-gray-200:hover,
+.dark .hover\:bg-gray-300:hover {
+    background-color: #475569 !important; /* Slate 600 */
+}
+
+/* Text Colors - More Specific Overrides */
+.dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
+    color: #f8fafc !important; /* Slate 50 */
+}
+
+.dark p, .dark span, .dark div {
+    color: #cbd5e1; /* Slate 300 */
+}
+
+.dark .text-gray-900,
+.dark .text-gray-800 {
+    color: #f1f5f9 !important; /* Slate 100 */
+}
+
+.dark .text-gray-700 {
+    color: #e2e8f0 !important; /* Slate 200 */
+}
+
+.dark .text-gray-600 {
+    color: #cbd5e1 !important; /* Slate 300 */
+}
+
+.dark .text-gray-500 {
+    color: #94a3b8 !important; /* Slate 400 */
+}
+
+.dark .text-gray-400 {
+    color: #64748b !important; /* Slate 500 */
+}
+
+/* Link Colors in Dark Mode */
+.dark a.text-gray-800:hover {
+    color: #ffffff !important;
+}
+
+/* Borders - Lighter for better definition */
+.dark .border-gray-200,
+.dark .border-gray-300,
+.dark .divide-gray-200 > * + * {
+    border-color: #475569 !important; /* Slate 600 */
+}
+
+/* Forms */
+.dark input[type="text"],
+.dark input[type="password"],
+.dark input[type="email"],
+.dark input[type="datetime-local"],
+.dark select,
+.dark textarea {
+    background-color: #020617 !important; /* Slate 950 - Darker Input Bg */
+    border-color: #475569 !important; /* Slate 600 - Visible Border */
+    color: #f1f5f9 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+    color: #64748b !important;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+    border-color: #60a5fa !important;
+    background-color: #0f172a !important; /* Slightly lighter on focus */
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.3) !important;
+}
+
+/* Tables */
+.dark thead.bg-gray-50 {
+    background-color: #0f172a !important; /* Darker Header */
+    border-bottom: 2px solid #475569 !important;
+}
+
+.dark th.text-gray-700 {
+    color: #f1f5f9 !important;
+}
+
+.dark td.text-gray-800 {
+    color: #e2e8f0 !important;
+}
+
+.dark tr.hover\:bg-gray-50:hover {
+    background-color: #334155 !important;
+}
+
+/* Status Badges in Dark Mode */
+.dark .bg-green-100 {
+    background-color: #064e3b !important; /* Dark Green */
+}
+.dark .text-green-800 {
+    color: #a7f3d0 !important; /* Light Green Text */
+}
+
+.dark .bg-yellow-100 {
+    background-color: #78350f !important; /* Dark Yellow/Orange */
+}
+.dark .text-yellow-800 {
+    color: #fde68a !important; /* Light Yellow Text */
+}
+
+.dark .bg-gray-100 {
+    background-color: #334155 !important; /* Dark Slate */
+}
+.dark .text-gray-800 {
+    color: #f1f5f9 !important; /* White Text */
+}
+
+/* Custom Text Colors */
+.dark .text-\[\#3A5AFE\] {
+    color: #60a5fa !important; /* Lighter Blue for Dark Mode */
+}
+
+/* Glassmorphism overrides */
+.dark .glass {
+    background: rgba(30, 41, 59, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark .glass h1,
+.dark .glass h2,
+.dark .glass h3,
+.dark .glass p,
+.dark .glass span,
+.dark .glass div {
+    color: #e2e8f0 !important;
+}
+
+/* Dark Mode Toggle Button */
+#darkModeToggle {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+#darkModeToggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.dark #darkModeToggle {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: #475569;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Animations */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slide-in {
+    animation: slideIn 0.5s ease-out forwards;
+}
+
+/* PWA Install Prompt */
+#install-prompt {
+    display: none;
+}
+
+/* Priority Colors */
+.priority-high {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.priority-medium {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.priority-low {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.dark .priority-high {
+    background-color: #7f1d1d;
+    color: #fecaca;
+}
+
+.dark .priority-medium {
+    background-color: #78350f;
+    color: #fef3c7;
+}
+
+.dark .priority-low {
+    background-color: #064e3b;
+    color: #d1fae5;
+}
+
+/* Subtask Styles */
+.subtask-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s;
+}
+
+.subtask-item:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.dark .subtask-item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.subtask-item.completed {
+    opacity: 0.6;
+}
+
+.subtask-item.completed .subtask-text {
+    text-decoration: line-through;
+}
+
+.subtask-checkbox {
+    width: 1.25rem;
+    height: 1.25rem;
+    cursor: pointer;
+}
+
+.subtask-text {
+    flex: 1;
+}
+
+.subtask-delete {
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.subtask-item:hover .subtask-delete {
+    opacity: 1;
+}
